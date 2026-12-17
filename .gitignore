@@ -1,0 +1,15 @@
+.venv*/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+/results/
+/Depth-Anything-3/
+/sam2/
+/vggt/
+*.npz
+*.pt
+*.pth
+dataset/annotate.html
+dataset/extra/
+dataset/40.json
