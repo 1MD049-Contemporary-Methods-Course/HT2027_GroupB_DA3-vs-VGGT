@@ -14,4 +14,4 @@ I reconstructed a duck in 3D from a single video and tested nine DA3 configurati
 
 The group tested VGGT on different scenes, so these results only compare DA3 configurations.
 
-[Full report (PDF)](DA/report/DA3_results.pdf) · [Experiment data](DA/report/experiments.csv) · [Setup and notebooks](DA/README.md)
+
