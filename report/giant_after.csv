@@ -1,0 +1,37 @@
+source,target,landmark,error_px
+frames/frame_00.jpg,frames/frame_04.jpg,Right eye center,7.994758240170265
+frames/frame_00.jpg,frames/frame_04.jpg,Beak tip,15.960109381116117
+frames/frame_00.jpg,frames/frame_09.jpg,Right eye center,13.171161804560693
+frames/frame_00.jpg,frames/frame_14.jpg,Beak tip,23.1062005534181
+frames/frame_00.jpg,frames/frame_19.jpg,Right eye center,7.529109985503899
+frames/frame_00.jpg,frames/frame_19.jpg,Beak tip,7.765598245387151
+frames/frame_04.jpg,frames/frame_00.jpg,Right eye center,7.3535230970216166
+frames/frame_04.jpg,frames/frame_00.jpg,Beak tip,9.739536182015271
+frames/frame_04.jpg,frames/frame_09.jpg,Right eye center,6.968051623839591
+frames/frame_04.jpg,frames/frame_09.jpg,Tail tip,9.767488833722087
+frames/frame_04.jpg,frames/frame_14.jpg,Tail tip,21.081830553631622
+frames/frame_04.jpg,frames/frame_14.jpg,Beak tip,10.12453120043792
+frames/frame_04.jpg,frames/frame_19.jpg,Right eye center,7.667471347088787
+frames/frame_04.jpg,frames/frame_19.jpg,Tail tip,2.6754608540352387
+frames/frame_04.jpg,frames/frame_19.jpg,Beak tip,17.171827684991555
+frames/frame_09.jpg,frames/frame_00.jpg,Right eye center,15.776222103308886
+frames/frame_09.jpg,frames/frame_04.jpg,Right eye center,10.563212597181248
+frames/frame_09.jpg,frames/frame_04.jpg,Tail tip,11.703838491272473
+frames/frame_09.jpg,frames/frame_14.jpg,Tail tip,27.19463978091784
+frames/frame_09.jpg,frames/frame_19.jpg,Right eye center,11.19992894785902
+frames/frame_09.jpg,frames/frame_19.jpg,Tail tip,11.124967969928127
+frames/frame_14.jpg,frames/frame_00.jpg,Beak tip,19.652675185227128
+frames/frame_14.jpg,frames/frame_04.jpg,Tail tip,22.669182569827345
+frames/frame_14.jpg,frames/frame_04.jpg,Beak tip,10.790085335400535
+frames/frame_14.jpg,frames/frame_09.jpg,Tail tip,34.374682405045085
+frames/frame_14.jpg,frames/frame_19.jpg,Tail tip,25.839944738982112
+frames/frame_14.jpg,frames/frame_19.jpg,Beak tip,22.871471340109128
+frames/frame_19.jpg,frames/frame_00.jpg,Right eye center,5.793424820865957
+frames/frame_19.jpg,frames/frame_00.jpg,Beak tip,6.663444199772493
+frames/frame_19.jpg,frames/frame_04.jpg,Right eye center,9.044765915152126
+frames/frame_19.jpg,frames/frame_04.jpg,Tail tip,31.28315977874067
+frames/frame_19.jpg,frames/frame_04.jpg,Beak tip,20.122474813336623
+frames/frame_19.jpg,frames/frame_09.jpg,Right eye center,9.251226321990156
+frames/frame_19.jpg,frames/frame_09.jpg,Tail tip,66.41960764087462
+frames/frame_19.jpg,frames/frame_14.jpg,Tail tip,67.20036731913893
+frames/frame_19.jpg,frames/frame_14.jpg,Beak tip,24.058092814751653
